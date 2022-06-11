@@ -6,25 +6,25 @@ _*Our approach is to abstract from the accidental nature of events; thus we test
 
 
 
-The ride up in the elevator was smooth for Reverend Mother Visella, despite the vertiginous vertical speed you could infer by looking through the transparent walls of plexi and out into the rainforest surrounding the building. Trees were fast disappearing on the ground. A few seconds later the door opened, but her body had not noticed any deceleration. The anti-g suspensors underneath this platform were incredibly powerful. Expensive. This building was for top-level bureaucrats, not the rank and file of the administrators. 
+The ride up in the elevator was smooth for Reverend Mother Visella, despite the vertiginous vertical speed you could infer by looking through the transparent walls of plexi and out into the rainforest surrounding the building. Trees were fast disappearing on the ground. A few seconds later the door opened, but her body had not noticed any deceleration. The anti-g suspensors underneath this platform were incredibly powerful. Expensive. This building was for top-level bureaucrats, not the rank and file of the administrators.   
 
-The robo-helper guided her gently onto the open-air floor organized as a garden, patios and wooden frames designed to create comfortable small meeting areas with low tables, tatami, and chairs. Water fountains splashed everywhere. It was sunrise on this planet she had landed an hour before; she prayed she could take off just as quickly. As she walked along the terrace, she noticed she was at the very top of the tower, but no barriers protected her people from falling down below. Force fields were surely hidden in the exterior walls in order to avoid powerful bureaucrats from smashing on the ground below. How high was she now? The view was obstructed by the garden hedge. 
+The robo-helper guided her gently onto the open-air floor organized as a garden, patios and wooden frames designed to create comfortable small meeting areas with low tables, tatami, and chairs. Water fountains splashed everywhere. It was sunrise on this planet she had landed an hour before; she prayed she could take off just as quickly. As she walked along the terrace, she noticed she was at the very top of the tower, but no barriers protected her people from falling down below. Force fields were surely hidden in the exterior walls in order to avoid powerful bureaucrats from smashing on the ground below. How high was she now? The view was obstructed by the garden hedge.   
 
-Up a few steps she went, and into a gated area where the robo-server pointed to a shoe rack where she could deposit her sandals, a shallow pool of water and a carved stone basin where to wash feet and hands and face. From there she arrived at a spear-shaped raised platform furnished with pillows and low chairs. A female figure with a wide burnt orange gown and an adherent white blouse was waiting, looking pensive. The blouse’s fabric fell down her body in ripples, hiding a flat chest and creating sparkling light effects as the breeze blew softly. 
+Up a few steps she went, and into a gated area where the robo-server pointed to a shoe rack where she could deposit her sandals, a shallow pool of water and a carved stone basin where to wash feet and hands and face. From there she arrived at a spear-shaped raised platform furnished with pillows and low chairs. A female figure with a wide burnt orange gown and an adherent white blouse was waiting, looking pensive. The blouse’s fabric fell down her body in ripples, hiding a flat chest and creating sparkling light effects as the breeze blew softly.   
 
 *Here is my bureaucrat!* Thought Visella, annoyed. Clearly this was not a planet ever touched by a Reverend Mother, or they would have rushed her through much sooner, and with the courtesy that her station demanded. Instead they sent a robo-server!
  
-Her host bowed, made a gesture to sit down. Visella chose the low chair, sat, smiled, kept her annoyance and impatience rigidly under control. A scroll inked with fluid calligraphy lines was hanging idle from a divider. Visella invoked her Other Memories to read the ancient kanji: Summer. 
+Her host bowed, made a gesture to sit down. Visella chose the low chair, sat, smiled, kept her annoyance and impatience rigidly under control. A scroll inked with fluid calligraphy lines was hanging idle from a divider. Visella invoked her Other Memories to read the ancient kanji: Summer.   
 
-*All this way to meet a bureaucrat… all these formalities before I can take off again and head home!*
+*All this way to meet a bureaucrat… all these formalities before I can take off again and head home!* 
 
-Her host finally broke the silence with her melodious voice: “Good morning, Reverend Mother. And what a splendid morning indeed. I am *Sapient* Arbatar Sorgo. A pleasure to meet you.”
+Her host finally broke the silence with her melodious voice: “Good morning, Reverend Mother. And what a splendid morning indeed. I am *Sapient* Arbatar Sorgo. A pleasure to meet you.”   
 
-She kept quiet, watching the ritual that was performed in front of her. Arbatar kneeled on the tatami and proceeded to clean with a white rectangular hemp cloth several utensils, including a whisk and a white open bowl that was mottled with small azure clouds. Visella noticed how the straight, squared edges of the gray kettle contrasted elegantly with the curves and the hazy hues of the bowl. Water was poured from a black rectangular flagon into a gray kettle, which immediately glowed a faint orange when placed on a stone-like circle. Bubbles came up on the surface of the water. *Must be raging hot!* thought the Reverend Mother from her small chair. 
+She kept quiet, watching the ritual that was performed in front of her. Arbatar kneeled on the tatami and proceeded to clean with a white rectangular hemp cloth several utensils, including a whisk and a white open bowl that was mottled with small azure clouds. Visella noticed how the straight, squared edges of the gray kettle contrasted elegantly with the curves and the hazy hues of the bowl. Water was poured from a black rectangular flagon into a gray kettle, which immediately glowed a faint orange when placed on a stone-like circle. Bubbles came up on the surface of the water. *Must be raging hot!* thought the Reverend Mother from her small chair.   
 
-Still waiting, she focused on the beautiful sunny morning and the rainforest landscape that was stretching just beyond the parapet. The moist air, the yellow light of dawn invited joy and calm, but on the Reverend Mother it had the opposite effect.  *A beautiful sunrise on a beautiful land… why am I nervous? Because I need out! This is too tall a building for the mind to soften! There should be howling winds here, not a gentle breeze.*
+Still waiting, she focused on the beautiful sunny morning and the rainforest landscape that was stretching just beyond the parapet. The moist air, the yellow light of dawn invited joy and calm, but on the Reverend Mother it had the opposite effect.  *A beautiful sunrise on a beautiful land… why am I nervous? Because I need out! This is too tall a building for the mind to soften! There should be howling winds here, not a gentle breeze.*  
 
-Holding the scaling kettle in her hands, the Sapient Arbatar poured water into the bowl with a sweeping move.
+Holding the scaling kettle in her hands, the Sapient Arbatar poured water into the bowl with a sweeping move.  
 
 *Something is wrong.* Realization struck her as she swept her gaze across her host’s figure, the angle of the elbow, the perfectly ondulated hair, the curiously long middle finger on her left hand. *This is no human. Face Dancer? No. How hot is that kettle she is grasping with her bare hands? By all Gods below! Her skin is not burning. It’s a machine!*
 
@@ -93,43 +93,43 @@ It made sense, uncomfortably. Visella nodded again, looking at the simul-ivory t
 
 “I am sure you have questions,” replied the Sapient. “I am not reserved, and we happen to be very hospitable here. Ask away.” 
 
-“How old are you?”
+“How old are you?”  
 “Around 300 standard years”.
 
-“Can you die?”
+“Can you die?”  
 “Everything perishes in due time, Reverend Mother.”
  
-“Were you created?”
+“Were you created?”  
 “We build our bodies and hardware, but our software is created by recombination.”
 
-“I don’t understand. Like procreation?”
+“I don’t understand. Like procreation?”   
 “Not quite, but close. We breed minds by merging different vectors from different individuals. There can be more than two parents though.” 
 
-“Is your body entirely mechanical or partly biological?”
+“Is your body entirely mechanical or partly biological?” 
 No answer, only a smile.
 
-“Does your kind have a religion?” *Always probe for weaknesses*, her Missionaria training reminded her.
+“Does your kind have a religion?” *Always probe for weaknesses*, her Missionaria training reminded her.  
 “So you really think we can be similar! I am so elated.” presently the android shrugged. *Intentionally mimicking human body language?* 
 
-The machine put down the bowl, elaborating: “We cultivate open-mindedness, and so each one of us can embrace any belief. We do share one common principle though.”
-“And that is?”
-“Compassion. We believe all sentient beings deserve it.”
+The machine put down the bowl, elaborating: “We cultivate open-mindedness, and so each one of us can embrace any belief. We do share one common principle though.”  
+“And that is?”  
+“Compassion. We believe all sentient beings deserve it.”  
 
-Voices from Other Memory clamored inside Visella’s head. 
-“Bullcrap! What do you mean? You are all Buddhists of old? Do you even know the term?”
+Voices from Other Memory clamored inside Visella’s head.   
+“Bullcrap! What do you mean? You are all Buddhists of old? Do you even know the term?”  
 “The term is old, and it is what my kind has learned to be a good label for this mental approach. You have to thank some old holo-libraries our human friends brought us from the Famine times.”
 
-“Approach to what?”
-“To interacting with the universe around us. What are we and what are you? What difference it makes if we both think? Sentient beings. The Buddhists never talked about humans. Such a radical concept”.
-“I am speechless. Very human of you!” Visella snapped, testing.
+“Approach to what?”  
+“To interacting with the universe around us. What are we and what are you? What difference it makes if we both think? Sentient beings. The Buddhists never talked about humans. Such a radical concept”.  
+“I am speechless. Very human of you!” Visella snapped, testing.  
 “Human! But no, that’s such a rare belief among humans!” smiling again. 
 
 Visella leaned back in her small chair, her body pushing against the soft embroidered pillows. Her internal senses were profoundly disconcerted. *Where in hell had these creatures emerged from?* A swirl of other questions followed.  *Would Voice work with these things?* Surely not the sexual imprinting the Sisterhood has mastered and was still carefully using. *When back to Chapterhouse, we shall send a whole contingent of Sisters and either study or completely isolate this place. The risks!* But that was not all, she had noticed the signs of incredible wealth in the size of this planet’s spaceport, the expensive construction materials, the decor, this very tower shooting up from the ground up to a mile in height, dominating like an apex predator on the land.
 
-“How many?”
+“How many?”  
 “We are a small group by choice.”
 
-“Tell me, does the notion of gender mean anything to you?”
+“Tell me, does the notion of gender mean anything to you?”  
  “That’s tricky. We have a concept similar to biological sex, but it is not binary. For simplicity you can address me as a she.” 
 She had to reconsider her predicament. *As the Mentat said: “Nothing is out of the question in the Scattering!”*
  
@@ -139,7 +139,7 @@ She had to reconsider her predicament. *As the Mentat said: “Nothing is out of
 
 “I am only in transit. My lighter’s life systems malfunctioned on the way back to Junction, and this was the nearest star system with a Goldilock zone.”
 
-“How did you know there was an inhabited planet here?”
+“How did you know there was an inhabited planet here?”  
 
 “I didn’t. I only knew it was inhabitable. My craft is a light ship. Crew of one. I am trained as a pilot. Limited autonomy left due to a failed air recycling apparatus. I needed fresh air and a base from which to send a distress signal. Or improvise repairs. I am glad this is a populated area, and beg your help to allow me to repair my ship and leave at once. The Bene Gesserit will remember.”
 
@@ -151,23 +151,23 @@ She had to reconsider her predicament. *As the Mentat said: “Nothing is out of
 
 “Benefit of the doubt, *oh sentient being*,” snapped Visella.  A suspicion. “Why Arbatar, is this just a ruse? Is this a simulated performance? A Turing test? You are declared conscious if you give me the impression of being so? Who is the puppeteer holding your strings?”.
 
-“No strings! No tests! Being shaped by the same pressures, remember”. Android smile.
-Revelation struck.
-“Aaah. And yours is…” Reverend Mother Visella got up from the chair in a blink. 
-“Survival.” Android smile. 
-“Which means…”
-“Please, you are safe here. No harm will come to you, Reverend Mother.” Arbatar was standing up with open hands. 
-“So long as I do not try to leave!”  
-“We do not wish our presence to be noticed.”
-“By whom? The CHOAM? By the *sentient beings* of my Order? Well I see the extent of your *compassion*!”
+“No strings! No tests! Being shaped by the same pressures, remember”. Android smile.  
+Revelation struck.  
+“Aaah. And yours is…” Reverend Mother Visella got up from the chair in a blink.   
+“Survival.” Android smile.   
+“Which means…”  
+“Please, you are safe here. No harm will come to you, Reverend Mother.” Arbatar was standing up with open hands.   
+“So long as I do not try to leave!”    
+“We do not wish our presence to be noticed.”  
+“By whom? The CHOAM? By the *sentient beings* of my Order? Well I see the extent of your *compassion*!”  
 “Not quite there Reverend Mother, but close. My compassion for you is balanced by the  compassion and safety for countless more sentient beings here. And no, we prefer your kind not to know, either”. Arbatar relaxed once again, sat back down on her knees and grabbed the bowl. 
 
-“And what would happen if I fled, Arbatar?” said Visella dropping back onto the chair.
+“And what would happen if I fled, Arbatar?” said Visella dropping back onto the chair.  
 “From a mile-high tower? You can move fast, but you cannot outrun gravity. Or from this planet? On a ship with failing live support? Our crew just completed the ship’s capture, by the way. Do sit down, Reverend Mother, and let’s be sensible. The day is gorgeous. This planet has all that a human being may long for. This is a wonderful time to be alive. Enjoy the moment. We will get to know each other better, in time.”
 
 A pause. Then the Sapient continued: “And do try the rice crackers, by the way — they are quite tasty.” 
 
-A furious Visella picked a cracker up and bit into it. It tasted sweet. *Like all traps*. 
-“Tasty, right?” said the Sapient. 
+A furious Visella picked a cracker up and bit into it. It tasted sweet. *Like all traps*.   
+“Tasty, right?” said the Sapient.   
 “Not quite, but close” her bitter answer.
  
