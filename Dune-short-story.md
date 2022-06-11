@@ -2,6 +2,8 @@ _*Our approach is to abstract from the accidental nature of events; thus we test
 
 --- THE IXIAN RENAISSANCE 
 
+***
+
 
 
 The ride up in the elevator was smooth for Reverend Mother Visella, despite the vertiginous vertical speed you could infer by looking through the transparent walls of plexi and out into the rainforest surrounding the building. Trees were fast disappearing on the ground. A few seconds later the door opened, but her body had not noticed any deceleration. The anti-g suspensors underneath this platform were incredibly powerful. Expensive. This building was for top-level bureaucrats, not the rank and file of the administrators. 
