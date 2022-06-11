@@ -169,4 +169,4 @@ A pause. Then the Sapient continued: “And do try the rice crackers, by the way
 
 A furious Visella picked a cracker up and bit into it. It tasted sweet. *Like all traps*.   
 “Tasty, right?” said the Sapient.   
-“Not quite, but close” was the Reverend Mother’s bitter answer. 
+“Not quite, but close,” was the Reverend Mother’s bitter answer. 
