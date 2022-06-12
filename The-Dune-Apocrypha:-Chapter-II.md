@@ -1,4 +1,4 @@
-# II
+# Chapter II
 
 > *I tell you that below the desert of Dune there is a secret place with the greatest treasure of all time. I do not lie. When the last worm dies and the last melange is harvested upon our sands, these deep treasures will spring up throughout our universe. As the power of the spice monopoly fades and the hidden stockpiles make their mark, new powers will appear throughout the realm. It is time humans learned once more to live in their instincts.*   
 > --- EMPEROR LETO II ATREIDES TO HARQ AL-ADA 
