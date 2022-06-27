@@ -72,6 +72,7 @@ Bellonda stepped back, fell onto the chair-dog and losing her balance she half s
 *Scytale-bis dead. Scytale-ter likely dead, if I had to guess. We wake them too early!*
 Murbella's voice boomed from the other room: "If this one is done, we only have one usable ghola left. Do not spare any of your prejudices on the next one. We do not need any of our Bene Gesserit taboos to weaken us further."
 
->>> Back to [Chapter 2](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-II)
 >>> Chapter 4
+>>> Back to [Chapter 2](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-II)
+
 
