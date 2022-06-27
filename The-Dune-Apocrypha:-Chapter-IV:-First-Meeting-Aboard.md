@@ -104,7 +104,7 @@ Teg: "You are released from service. Served House Atreides for over five thousan
 
 Duncan (*body caving in*): "But I ... what… you cannot…"
 
-Teg: "Teg Miles of Atreides descent just released you. The values and reasons, the affections that went with the oath, those will remain yours forever. But no more Duncan a cage of his own making.”
+Teg: "Teg Miles of Atreides descent just released you. The values and reasons, the affections that went with the oath, those will remain yours forever. But no more Duncan in a cage of his own making.”
 
 Duncan: “I… do not know whether to thank you or…”
 
