@@ -23,53 +23,94 @@ Having reached the ante-chamber of Scytale's section, she stopped to recompose h
        
 Scytale-*ter* was only eleven. The child that was not a child was sitting on a chair much larger than his body, a situation that surely made the adult mind inside the body uneasy. Bellonda entered the observation room and found Murbella was already there waiting. 
 
-"Has he been there all along?" murmured Bellonda, almost fearful he could hear them through the screens. "I do not have all day, Bell. How long will this take?" Murbella's always had a whiplash tone these days, betraying the Honored Maters their Order has absorbed into their own needed to constantly be kept in their place. Bell reminded herself that until recently, the only way a Matre had become the High Matre was killing her predecessor. Their fighting skills and faster-than-the-eye speed made them no match for Bene Gesserit training. *That's why we tame them with our other teachings.* She found herself shrugging, out of unusual lack of self control for a Reverend Mother. *Murbella must always be on high alert when with these other Sisters.* 
+"Has he been there all along?" murmured Bellonda, almost fearful he could hear them through the screens. "I do not have all day, Bell. How long will this take?" Murbella's always had a whiplash tone these days, betraying the Honored Maters their Order has absorbed into their own needed to constantly be kept in their place. Bell reminded herself that until recently, the only way a Matre had become the High Matre was killing her predecessor. Their fighting skills and faster-than-the-eye speed made them no match for Bene Gesserit training. 
+
+*That's why we tame them with our other teachings.* She found herself shrugging, out of unusual lack of self control for a Reverend Mother. 
+*Murbella must always be on high alert when with these other Sisters.* 
 
 "Our Imprinters have been at work earlier this morning. He still believes he is on the no-ship. We built a perfect replica of his quarters." 
+
 "Better getting started, Bell."
 
 "Where is Odrade?" said the Master as Murbella entered the room, closing the door behind her. The Master's eyes looked deep, his whole being looking inward, adjusting to his recently acquired memories. 
+
 "Odrade is dead. I rule now" replied Murbella, finding a dog-chair to sit in, her black and white Matres robe coming to rest in cascading creases around her. 
+
 "Rule? I thought you used elections. An unusual successor. You do not wear the Sisters' aba."
+
 "Much has changed, but much has stayed the same."
+
 "I see. I am a new ghola. How much time?"
+
 "Two years. Since your last incarnation's death." lied Murbella, glancing at the comeyes that were watching the meeting. Bellonda would be observing the scene and reporting back later.
+
 "How did I die? I cannot recall."
+
 "Honored Matres’ attack on Chapterhouse. Many deaths. We prevailed. There is a truce between the Orders." she suppressed a sigh. She had rehearsed this fabrication many times. 
+
 "What do you call them Matres?"
-"Because that's how they call themselves. Do you want me to call them whores?"
+
+"Because that's how they call themselves. Do you want me to call them *whores*?"
+
 "You were one of them."
+
 "I was. Before giving the Bene Gesserit children."
+
 A long silence. There was no betraying the look of distrust in his eyes. *We came to the Tleilaxu pretending to follow their cult; the other one, Master Waff, fell intro the trap so easily -- but he is gone, and this one is not easily fooled.*
+
 "I heard you met Muad'Dib in the old times of the Imperium. Tell me how it was." that was the beginning of Murbella's distraction.
+
 "Do you remember the old times?"
+
 "Mother Gaius Helen Mohiam is in me. She remembers the little conspiracy we hatched together on Wallach IX.
 Scytale-bis was rubbing his hand on a place on his chest, just like his previous incarnation. Except the previous incarnation was not dead, was on a real no-ship somewhere they could not track, away with Sheeana and Duncan.
 
 The Master seemed lost in thought. A delay in amalgamating his new memories? This was a good test as anything; they were not sure the knowledge he had passed to the Sisterhood would be enough not to just create a ghola, but a ghola of a Tleilaxu Master. Who knows what secrets he had withheld from them!
+
 "I.." a slight stumbling of the words, ".. was with Muad'Dib in Sietch Tabr the night of the crisis. His eyes burnt by the stone-burner, empty sockets, but how alive he looked instead! His hand never wavered, his steps so sure making his way through the ancient tunnels."
+
 "Using his prescience to guide him, though it guided him to a bitter end."
+
 "He sacrificed himself so that the Prophet Leto could be born." he reprimanded her, "I was there. I offered him to revive his beloved Chani, to live the life he wanted, to delay the inevitable moment."
+
 Murbella held her breath in silence. 
+
 "He did not took the offer. Walked into the desert as Fremen law prescribed. And thus saved the future of Leto and Ghanima. What a supreme act of sacrifice!"
+
 "There and then you learned you could restore a ghola's memories. Muad'Dib did it for Duncan. That allowed you and the Masters to serially live for thousands of years. How can you remember that moment? You were killed at Muad'Dib's hand. Face dancers retrieved your body? Did you infiltrate the deathstills of the Fremen?"
+
 Scytale simply stared. 
+
 "As I died, a look of astonishment came about his face" he continued to remember. "Pure surprise."
+
 "Paul Muad'Dib the Kvisatch Haderach came and went, Scytale. The Prophet came and went. Look around. Only we remain now."
+
 "And no more sandworms?"
+
 "That's not accurate. We have the Prophet. The sandworms. Come in!" she clapped her hands.
+
 Just like it happened before with the first Master, the door opened and a suspended container came in pushed by a Sister. A three-foot long sandworm was squirming in the sand, pushing against the transparent plexi. *Here we go again.* 
+
 Bellonda observed that real deja vu, deep panic taking over the Master. 
+
 "We have brought back the Prophet!" barked Murbella, "And the spice is back! For all that you hold sacred, can you not see what we are doing here? You wanted the True Belief to  spread like fire in the Universe, this is how we will help you do it!"
+
 Scytale's child hands were shaking, an uncontrollable trembling was taking over his whole body. She hoped this would play out as they had planned. *Will he see through our ploy? We must have his spice-production tanks! The last secret!*
+
 "Give me my own tanks! If you are on the same side as you profess, why do you take everything away from me!". The shaking did not stop even as he jumped on his legs, stumbled toward the container, fell on his knees staring at the miniature worm's mouth full of fires.
+
 And then, Scytale collapsed.
 
 Screaming to the comeyes, Murbella jumped to the Master's side: "Bell, bring the medics in! His heart stopped beating!"
+
 The medics scrambled in from a hidden door, defibrillators in hand, put the body on the portable bed, did what they had done before. 
+
 Murbella's eyes glared at the point on the false wall where she knew Bellonda was staring from the observation room on the other side. "Pray he lives Bell. Or next time I will have the doctors in for you!"
+
 Bellonda stepped back, fell onto the chair-dog and losing her balance she half slipped to the floor, her eyes wide at the direct threat a Sister had made to another Sister just now. 
+
 *Scytale-bis dead. Scytale-ter likely dead, if I had to guess. We wake them too early!*
+
 Murbella's voice boomed from the other room: "If this one is done, we only have one usable ghola left. Do not spare any of your prejudices on the next one. We do not need any of our Bene Gesserit taboos to weaken us further."
 
 >>> [Chapter 4: First Meeting Aboard](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-IV:-First-Meeting-Aboard)
