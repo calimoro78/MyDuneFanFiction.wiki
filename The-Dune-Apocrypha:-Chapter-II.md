@@ -34,7 +34,7 @@ As the lights came back on, another Oriana crossed back to the main corridor, cl
 In a last glimpse of awareness, Oriana the Acolyte saw herself from above, particles of light around her, felt her mind dissolve in the air. 
 
 
->>> Chapter 3: Taboo breakers <<<
+>>> [Chapter 3: Taboo breakers](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-III:-Taboo-breakers) <<<
 
 
 >>> [Back to Chapter 1](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-I) <<<
