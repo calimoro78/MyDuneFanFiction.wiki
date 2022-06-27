@@ -89,17 +89,28 @@ Teg: "And, Duncan?"
 Duncan (*turning his head, one foot already out of the room*): "Yes?"   
 
 Teg: "What would have Leto Atreides the First said, had he known your oath to his House required five or more thousands of years of uninterrupted service, extending even to future Atreides Reverend Mothers?"
+
 Duncan: "Leto is dead."
+
 Teg: "I am Atreides, Duncan.”
+
 Duncan: “Your face reminds me of this very fact every minute. As Odrade kindly reminded me, my water is yours.” (*bitterness*)
+
 Teg: “I am Atreides. And as Atreides, I now release you from your oath.”
+
 Duncan (*voice betraying confusion*): "Pardon me?"
+
 Teg: "You are released from service. Served House Atreides for over five thousand years. Gave his life on behalf of the House countless times. Now, you are free to choose what man you want to be."
+
 Duncan (*body caving in*): "But I ... what… you cannot…"
+
 Teg: "Teg Miles of Atreides descent just released you. The values and reasons, the affections that went with the oath, those will remain yours forever. But no more Duncan a cage of his own making.”
+
 Duncan: “I… do not know whether to thank you or…”
+
 Teg: “Focus on this instead, will you? As a Mentat. Why did Leto II the Tyrant keep bringing you back?"
 Duncan (*distraught face expression*): "The Paul Atreides who lived through him wanted me around."
+
 Teg: "Primary computation. Surely Paul loved you, the Duke Leto and Jessica as well." (*footsteps toward the opposite door.*) "And you are and were an incredible military mind. But now, answer the question: why did Leto keep bringing you back? *What part of the Golden Path required, may still require, a Duncan Idaho?*"
 
 >>>
