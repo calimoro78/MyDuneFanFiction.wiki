@@ -27,7 +27,7 @@ Teg: “So Duncan: can you find a suitable planet?, then: ration all melange unt
 
 Duncan: (*nods*).
 
-Sheeana: "If the Master spilled his secret, an axolotl tank could produce all the melange we need,” agreed Sheeana, “not to speak of earning us the coin we need for our voyage through the stars. And right on topic: where are we? Duncan erased the on-board computer memory.”
+Sheeana: "If the Master spilled his secret, an axolotl tank could produce all the melange we need, not to speak of earning us the coin we need for our voyage through the stars. And right on topic: where are we? Duncan erased the on-board computer memory.”
 
 Duncan: “It’s here in my mind, Sheeana. I will recreate pieces of it so that we can plan our course.”
 
