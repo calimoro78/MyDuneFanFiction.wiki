@@ -59,7 +59,7 @@ Duncan: "And each Sheaana they make will be a rebel one like you. Do you think O
 
 Sheeana: "Aah," (*another pause*) "maybe. If survival required it. The question is, whether Murbella will do it."
 
-Teg: "Third agenda item: we are a spaceship flying no flag and traveling in the void of space. We have a crew of fourty-three, including a splintered cell from Secret Israel, Tleilaxu Master Scytale, two futars. Besides our survival, I would like to invite you all, and by that I refer to the entire crew of this ship, to think about what you want to do with your existence in the Scattering. Under the constraint that in no way we can leave signs as to our position to either the Sisterhood or any splinter Honored Matres group that could still exist."
+Teg: "Third agenda item: we are a spaceship flying no flag and traveling in the void of space. We have a crew of forty-three, including a splintered cell from Secret Israel, Tleilaxu Master Scytale, two futars. Besides our survival, I would like to invite you all, and by that I refer to the entire crew of this ship, to think about what you want to do with your existence in the Scattering. Under the constraint that in no way we can leave signs as to our position to either the Sisterhood or any splinter Honored Matres group that could still exist."
 
 Sheeana: “Right. And it is about time we call an all-hands on deck. I will send word. In an hour on this very deck.” 
 (*Footsteps, Sheeana walking out.*)
