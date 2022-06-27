@@ -109,6 +109,7 @@ Teg: "Teg Miles of Atreides descent just released you. The values and reasons, t
 Duncan: “I… do not know whether to thank you or…”
 
 Teg: “Focus on this instead, will you? As a Mentat. Why did Leto II the Tyrant keep bringing you back?"
+
 Duncan (*distraught face expression*): "The Paul Atreides who lived through him wanted me around."
 
 Teg: "Primary computation. Surely Paul loved you, the Duke Leto and Jessica as well." (*footsteps toward the opposite door.*) "And you are and were an incredible military mind. But now, answer the question: why did Leto keep bringing you back? *What part of the Golden Path required, may still require, a Duncan Idaho?*"
