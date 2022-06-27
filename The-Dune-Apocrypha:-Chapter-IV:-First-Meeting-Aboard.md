@@ -6,7 +6,9 @@
 *Conversation recorded by the no-ship systems on day 3 from the Departure. Main deck’s commander room. Systems record three in attendance, identified as: Teg, Sheeana, Duncan. Notes captured with standard movement and emotional descriptors.*
 
 Teg Miles: “It is going to be just us three. First item of the day is, of course, the spice melange.” 
+
 Sheeana: “Our melange will support the needs for the Reverend Mothers aboard for about three years, if we exclude the spice needed for the sandworm’s catalysis.”
+
 Duncan Idaho *(coming from a distance, likely entering the room)*: “Sheeana, what happens to you when the spice runs out?”
 Sheeana: “Withdrawal may cause a slow agony until death, or mental crippling.”
 Teg: “No way to be weaned off of it?”
