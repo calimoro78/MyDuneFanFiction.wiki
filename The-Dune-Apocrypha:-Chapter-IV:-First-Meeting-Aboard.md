@@ -3,7 +3,7 @@
 >*Beginnings are such delicate times.* 
 >--– JESSICA OF HOUSE ATREIDES
 
-*Conversation recorded by the no-ship systems on day 3 from the Departure. Main deck’s commander room. Systems record three in attendance, identified as: Teg, Sheeana, Duncan. Notes captured with standard movement and emotional descriptors.*
+*Conversation recorded by the no-ship systems on day 3 from the Departure. Main deck’s commander room. Systems record three in attendance, identified as: Teg, Sheeana, Duncan. Notes captured with standard movement descriptors and voice tonalities.*
 
 Teg Miles: “It is going to be just us three. First item of the day is, of course, the spice melange.” 
 
