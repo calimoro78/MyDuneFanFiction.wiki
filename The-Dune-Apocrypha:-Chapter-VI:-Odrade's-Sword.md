@@ -193,3 +193,7 @@ She slipped into her robe without a sound, cracked open the door, and left.
 “After, check the man I brought into my room,” she instructed.
 
 *That’s something you did not tell me about being at the top, Odrade. Always watch the sword dangling over you, hung on a thin horsehair that may just snap.*
+
+>>> To [Chapter 7: Axolotl Tanks](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-VII:-Axolotl-Tanks)
+
+>>> Back to [Chapter 5](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-V:-A-Mentat%E2%80%99s-Dream)
