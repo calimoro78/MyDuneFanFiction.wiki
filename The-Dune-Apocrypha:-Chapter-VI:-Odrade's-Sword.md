@@ -21,7 +21,7 @@ With Sheeana here, she used to think, she could have set the power and responsib
 A gentle knock on the door announced her assistant Fayela, tasked to bring her the midnight coffee. “Come in.” Murbella cultivated an aura of fear on Central, and so the assistant came in silently and left swiftly like a ghost. 
 
 Like many times recently, she considered using a poison snooper, then decided to trust her Reverend Mother sensibility. Her body chemistry could always detect a poison and neutralize it. *Yet one day our famous Bene Gesserit powers may once again fall short of the advances of the universe around us. I need to develop more Plan Bs.*
-       
+
 She inhaled the smell of the warm coffee, a hint of melange, plus Matres’ powder of *guar-tea.* Everything had to mingle together. She missed the feeling and freedom of a walk outside, but did not want to bother calling her security detail.  
 
 *I remain the resting point of the scales.* The Matres lived in the illusion that they had won the war against the Sisterhood. And that day on Junction, the Sisterhood army had been defeated despite Miles Teg’s leadership. That part was true. Matre Murbella coming back to the Order, defeating the Supreme Honored Matre in combat, and bringing to them the Sisterhood’s secrets, chiefly including the location of Bene Gesserit’s Chapterhouse planet, was the illusion she had cultivated. *But I am no Matre. So slowly, I have turned completely into a Bene Gesserit. But I will never drop my Matre mask. *
