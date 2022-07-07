@@ -24,11 +24,11 @@ Like many times recently, she considered using a poison snooper, then decided to
 
 She inhaled the smell of the warm coffee, a hint of melange, plus Matres’ powder of *guar-tea.* Everything had to mingle together. She missed the feeling and freedom of a walk outside, but did not want to bother calling her security detail.  
 
-*I remain the resting point of the scales.* The Matres lived in the illusion that they had won the war against the Sisterhood. And that day on Junction, the Sisterhood army had been defeated despite Miles Teg’s leadership. That part was true. Matre Murbella coming back to the Order, defeating the Supreme Honored Matre in combat, and bringing to them the Sisterhood’s secrets, chiefly including the location of Bene Gesserit’s Chapterhouse planet, was the illusion she had cultivated. *But I am no Matre. So slowly, I have turned completely into a Bene Gesserit. But I will never drop my Matre mask. *
+*I remain the resting point of the scales.* The Matres lived in the illusion that they had won the war against the Sisterhood. And that day on Junction, the Sisterhood army had been defeated despite Miles Teg’s leadership. That part was true. Matre Murbella coming back to the Order, defeating the Supreme Honored Matre in combat, and bringing to them the Sisterhood’s secrets, chiefly including the location of Bene Gesserit’s Chapterhouse planet, was the illusion she had cultivated. *But I am no Matre. So slowly, I have turned completely into a Bene Gesserit. But I will never drop my Matre mask.*
 
-*And so we lure them with our  secrets, and covertly turn them into us. Odrade, you paved the way through me.* The Odrade Memory inside her did not smile. Coming to a resolution, Murbella took her light coat, azure and amber, and called for Bellonda. The Mentat-Reverend Mother’s raucous answer over the intercom revealed she was in an even worse mood than the Reverend Mother Superior. Murbella could not hide a hint of cruel satisfaction. *Odrade, why did you inflict me on Bell? *
+*And so we lure them with our  secrets, and covertly turn them into us. Odrade, you paved the way through me.* The Odrade Memory inside her did not smile. Coming to a resolution, Murbella took her light coat, azure and amber, and called for Bellonda. The Mentat-Reverend Mother’s raucous answer over the intercom revealed she was in an even worse mood than the Reverend Mother Superior. Murbella could not hide a hint of cruel satisfaction. *Odrade, why did you inflict me on Bell?*
 
-“*Bell needed to be shaken up. Too predictable.” *was the answer she felt in Other Memory.
+“*Bell needed to be shaken up. Too predictable.”* was the answer she felt in Other Memory.
 
 “Bell, I am taking a walk. See that I have the security I need. Discreet.”
 
@@ -49,7 +49,7 @@ She walked down to the ground floor, saw the security detail. She and the guards
 *And impetuous I have been*, she thought. *Institute formal training for the Matres! Grow our residences and schools tenfold! Suppress the Proctor committees! Ration all melange! Move the army cores from Junction to Chapterhouse!*
 And then some more.
 
-*Accelerate the desertification of the planet. Merge all fighting and Imprinting schools. Merge the Missionaria Protectiva with the army. Require every Matre with planetary command to be escorted to Chapterhouse to declare allegiance and receive full training, or else be replaced. Pair each one with a Sister-advisor.* She had imprinted all top army generals herself to avoid mutinies*. At this point, she knew the Matres were mostly under her control. 
+*Accelerate the desertification of the planet. Merge all fighting and Imprinting schools. Merge the Missionaria Protectiva with the army. Require every Matre with planetary command to be escorted to Chapterhouse to declare allegiance and receive full training, or else be replaced. Pair each one with a Sister-advisor.* She had imprinted all top army generals herself to avoid mutinies. At this point, she knew the Matres were mostly under her control. 
 
 That had come naturally. They feared violence and understood the threat of violence, even from a long-lost peer, who would spend mornings bothering to *discuss* with (instead of ordering around!) the Reverend Mothers who were her subjects. The secrets of body-chemistry, Voice, religious control, Truthsense and prana-bindu were tempting enough for a Matre to submit to a six month period of obedience and non-violence. Enforced by their peers. Yes, a few bodies had been removed from the training grounds in the early days. A few were Reverend Mother teachers’, but mostly Matres students’ who had been killed by their peers as punishment and example. *Do not let one bad apple bar us from grasping the secrets we seek, and the status we covet.* 
 
@@ -142,7 +142,7 @@ He stopped there, the last chord lingering in the hot air.
 
 “Better not to say that to the new students,” she advised while walking away. “Some itch to kill just like the man in your song.”  
 
-She strode on, shaking her head. *Reprimand recruiters on the quality of the male companions…* She had passed the flat area where the no-ship had been. *Don’t dwell on that*, she reminded herself. The air was pleasant, fireflies could be seen in the darkness beyond the lamplights. Then she reached the Labs, lights on day and night as the personnel were at work on the tanks. *I was almost calm. That idiot turned my mood sour again. *She went in and proceeded toward the axolotl tanks. *Let reality shake up my feelings.* 
+She strode on, shaking her head. *Reprimand recruiters on the quality of the male companions…* She had passed the flat area where the no-ship had been. *Don’t dwell on that*, she reminded herself. The air was pleasant, fireflies could be seen in the darkness beyond the lamplights. Then she reached the Labs, lights on day and night as the personnel were at work on the tanks. *I was almost calm. That idiot turned my mood sour again.* She went in and proceeded toward the axolotl tanks. *Let reality shake up my feelings.* 
 
 There she stood in darkness, thirty-five tanks around her, thirty-five women turned into engorged bodies with gigantic wombs, skin hanging like discolored draped fabric on all sides, metal tubes and robotic arms enveloping it like a containment frame. 
 
