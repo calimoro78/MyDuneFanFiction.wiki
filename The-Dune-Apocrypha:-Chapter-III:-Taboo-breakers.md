@@ -110,7 +110,7 @@ Bellonda stepped back, fell onto the chair-dog and losing her balance she half s
 
 Murbella's voice boomed from the other room: "If this one is done, we only have one usable ghola left of Scytale. Do not let any of your prejudices restrain your hand. We do not need any of our Bene Gesserit taboos to weaken us any further."
 
->>> [Chapter 4: Agenda Items](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-IV:-First-Meeting-Aboard)
+>>> [Chapter 4: Agenda Items](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-IV:-Agenda-items)
 >>>
 >>> Back to [Chapter 2](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-II)
 
