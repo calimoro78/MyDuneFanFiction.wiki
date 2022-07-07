@@ -62,7 +62,7 @@ Scytale looked back hesitantly at the Sisters behind him. 
 
 “Is that much to ask of a man several millennia old?”
 
-*So much easier than I ever hoped for,* thought Scytale, *but there will be a trap hidden in the deal. And yet, my tanks can spring a trap as well. *And with his hand he rubbed pensively the area on his chest where the nullentropy capsule was hidden. Below his skin, impenetrable to probes, stood a capsule that contained all the Tleilaxu’s civilization: blueprints, cell samples of all the great Masters, as well as countless heroes of old: the Duncans, Gurney Halleck, Thufir Hawat, Leto I and II, Paul Atreides, Jessica, even the Baron Harkonnen… many ways to set worlds afire with the true word of God. 
+*So much easier than I ever hoped for,* thought Scytale, *but there will be a trap hidden in the deal. And yet, my tanks can spring a trap as well.* And with his hand he rubbed pensively the area on his chest where the nullentropy capsule was hidden. Below his skin, impenetrable to probes, stood a capsule that contained all the Tleilaxu’s civilization: blueprints, cell samples of all the great Masters, as well as countless heroes of old: the Duncans, Gurney Halleck, Thufir Hawat, Leto I and II, Paul Atreides, Jessica, even the Baron Harkonnen… many ways to set worlds afire with the true word of God. 
 *My brothers, I will bring you back into existence. Then you will ask me to perform ghufran, purify my soul and body from the contact with the lawless Powindah, and I will set in kehl with you and feel the presence of God.*
 
 “Curious.” commented one of the Sisters.
@@ -71,7 +71,7 @@ Scytale looked back hesitantly at the Sisters behind him. 
 
 “He always rubs that area in his chest. The body does what the mind thinks.”
 
-*Heavens! *He froze, then blurted out: “Let’s see how serious you are then! Here are my immediate demands: the food is inadequate. I am to be relocated in bigger quarters with rooms prepared for the work. I need to be able to call you. And a Reverend Mother to volunteer for my experiments.”
+*Heavens!* He froze, then blurted out: “Let’s see how serious you are then! Here are my immediate demands: the food is inadequate. I am to be relocated in bigger quarters with rooms prepared for the work. I need to be able to call you. And a Reverend Mother to volunteer for my experiments.”
 
 “Forget it!” laughed Sheeana, standing up. “I am not sacrificing any of us for your tank business. But the rest is granted.”
 
@@ -85,7 +85,7 @@ Scytale looked back hesitantly at the Sisters behind him. 
   
  
  
-Later in his new quarters, over his newfound sweet dinner food, he reflected on the exchange. It had very different tones than what he was used to when negotiating with Odrade. *God bless my path, I will restore your religion and the Bene Tleilaxu. The trials you give me make me stronger. Bless your last master, for he will bring back an entire civilization, and with that the power of your revelation. *Much was to be done; firstly, the attempt to create a tank while taking control of the ship; then, the creation of his Face Dancers, finding a suitable planet. He could almost *feel *the path in front of him. And those new sisters, so naive. *And the ghola, but we Tleilaxu have ways to take care of him.* For the first time in years, he felt close to joy. *A holy joy, *he thought. The last Master who will bring the Bene Tleilaxu back. Scytale, who talked to Muad’Dib and saw the Prophet born! *I am the only one, and the first one. May God keep me humble.* 
+Later in his new quarters, over his newfound sweet dinner food, he reflected on the exchange. It had very different tones than what he was used to when negotiating with Odrade. *God bless my path, I will restore your religion and the Bene Tleilaxu. The trials you give me make me stronger. Bless your last master, for he will bring back an entire civilization, and with that the power of your revelation.* Much was to be done; firstly, the attempt to create a tank while taking control of the ship; then, the creation of his Face Dancers, finding a suitable planet. He could almost *feel* the path in front of him. And those new sisters, so naive. *And the ghola, but we Tleilaxu have ways to take care of him.* For the first time in years, he felt close to joy. *A holy joy,* he thought. The last Master who will bring the Bene Tleilaxu back. Scytale, who talked to Muad’Dib and saw the Prophet born! *I am the only one, and the first one. May God keep me humble.* 
  
  
 
