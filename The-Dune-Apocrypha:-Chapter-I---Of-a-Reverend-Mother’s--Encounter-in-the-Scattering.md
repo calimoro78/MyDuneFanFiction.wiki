@@ -168,4 +168,4 @@ A furious Visella picked a cracker up and bit into it. It tasted sweet. *Like al
 “Tasty, right?” said the Sapient. 
 “Not quite, but close,” was the Reverend Mother’s bitter answer.
 
->>> [Chapter 2: On the No-Ship](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-II) <<<
+>>> [Chapter 2: On the No-Ship](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-II---Lights-on-the-no-ship) <<<
