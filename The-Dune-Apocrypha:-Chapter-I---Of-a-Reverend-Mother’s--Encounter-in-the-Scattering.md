@@ -13,7 +13,7 @@ The robo-helper guided her gently onto the open-air floor organized as a garden,
 
 Up a few steps she went, and into a gated area where the robo-server pointed to a shoe rack where she could leave her sandals, a shallow pool of water and a carved stone basin where to wash her feet, hands and face. From there she arrived at a raised spear-shaped platform furnished with pillows and low chairs. A female figure with a wide burnt orange gown and a tight white blouse was waiting, looking pensive. The blouse’s fabric fell down her body in ripples, hiding a flat chest and creating sparkling light effects as the breeze blew softly. 
 
-*Here is the bureaucrat! *Thought Visella, annoyed. Clearly this was not a planet ever touched by a Reverend Mother, or they would have rushed her through much sooner, and with the courtesy that her station demanded. Instead they had sent a robo-server to escort her there!
+*Here is the bureaucrat!* Thought Visella, annoyed. Clearly this was not a planet ever touched by a Reverend Mother, or they would have rushed her through much sooner, and with the courtesy that her station demanded. Instead they had sent a robo-server to escort her there!
  
 Her host bowed, made a gesture to sit down. Visella chose the low chair, sat, smiled, kept her annoyance and impatience rigidly under control. A scroll was hanging idle from a divider, black ink flowing in beautiful calligraphy lines. Visella invoked her Other Memories to read the ancient kanji: *Summer*. 
 
