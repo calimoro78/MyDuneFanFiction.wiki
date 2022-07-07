@@ -1,6 +1,6 @@
 # Chapter V: A Mentat’s Dream
 
->*A domesticated animal is made captive by his habits. Not by his owner, not by his cage. Train a donkey to be tied to a pole, and eventually it will stay close to it even when it is not tied anymore. Even when the rope dangles on the ground, the animal thinks itself captive. *
+>*A domesticated animal is made captive by his habits. Not by his owner, not by his cage. Train a donkey to be tied to a pole, and eventually it will stay close to it even when it is not tied anymore. Even when the rope dangles on the ground, the animal thinks itself captive.*
 >---THE ZENSUNNI WANDERER
 
 For the first time in a long time, Duncan Idaho could not sleep. The familiar white noise of the no-ship which had become his permanent home, and perhaps his final home, the soft echoes from the hallways, the darkness around him did not help.
@@ -16,7 +16,7 @@ He rolled on a side, chest bare, extending an arm seeking a comforting presence 
 His body was twitching spasmodically, remembering her smell. Gradually the spasms passed. He closed his eyes once again, started reviewing all his lifespans in sequence, memory after memory. That was his sleep medicine.
 
 Sunsets on the sea, seagulls screaming in the wind as the evening breeze moved the waves. How many loves the young Atreides cadet had on Caladan! He remembered a blonde girl in her twenties, whispering in his ears the gentle words of a Danian song.
-Sands and rocks creating landscapes in hues of blue, yellow and purple. Stilgar the Naib at Sietch Tabr, offering him spice coffee. *We Fremen say that people come and go like the sand, but friends bonded in water are grounded on the rock. *The Fremen! Their wise ways of the desert, rooted in their unchangeable faith in doom. Doomed creatures like doomed had been their desert.
+Sands and rocks creating landscapes in hues of blue, yellow and purple. Stilgar the Naib at Sietch Tabr, offering him spice coffee. *We Fremen say that people come and go like the sand, but friends bonded in water are grounded on the rock.* The Fremen! Their wise ways of the desert, rooted in their unchangeable faith in doom. Doomed creatures like doomed had been their desert.
 
 The sweet face of Alia of the Knife, young Alia with her musical laughter. A Duncan Idaho that was designed as a weapon for both the Emperor Muad'Dib and his sister, the Zensunni philosopher.
 
