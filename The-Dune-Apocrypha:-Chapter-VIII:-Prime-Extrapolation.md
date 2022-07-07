@@ -5,7 +5,7 @@
 --- REFLECTIONS, THE ANONYMOUS MASTER
 
 The Council room on Central was quiet, crows squeaking in the courtyard outside where white desert flowers were blooming on the cacti. That morning Teg Miles could not but feel moody. Reawakened twice for the Sisterhood, his service never quite ending. His young flesh ached to live but his mind felt all the weight of his three hundred years of service. His thought went back to something that amused him at present. Another Teg lived on Sheeana's no ship, the one who had fought the Matres on Junction and saw victory turned to defeat at the hands of their secret sonic weapon. What was that Teg doing and thinking? Had the Tleilaxu ever brought back somebody twice at the same time? He made a mental note to ask any surviving Scytale ghola in the near future.  
-    
+
 His eyes sought Bellonda's familiar face. The Reverend Mother-Mentat was patiently waiting at the other side of the table. She wondered how it must feel to be grown-up Teg's mind in a ten-year-old body, whether it was discomforting for him to find his voice squirmy and young. *We awaken them too early!* And yet, they had done it once under Odrade, who was Teg's daughter; and done it again under Murbella. Old reservations died so quickly! 
 
 Like most Bene Gesserit, Bell was very alert about anything that could reveal affection. Affection bred dependency. It was deceptive. She sometimes found herself looking at the small child, evoking (believe it or not!) maternal feelings in her. Would his body resent the lack of a proper childhood? But he was an old, cunning man with the voice of an innocent. 
@@ -38,7 +38,7 @@ Bellonda’s answer was factual: "Two gholas. Archive records call them Scytale-
 
 "We considered many approaches. A T-probe may succeed where an Ixian one would fail. There are..." continued Bellonda, dissimulating her frustration. And yet Murbella asked her to report to Teg everything she was doing. Complete trust in this Atreides ghola, the most formidable commander the Sisterhood had ever had. And yet, a man and not a Sister.
 
-"Bell. At what point will we submit to necessity and leave our principles? You are falling deeper into violence. Look at yourself! Your repertoire needs updating." Bellonda felt struck by it, something very close to *Voice, *but kinder. 
+"Bell. At what point will we submit to necessity and leave our principles? You are falling deeper into violence. Look at yourself! Your repertoire needs updating." Bellonda felt struck by it, something very close to *Voice,* but kinder. 
 
 "Do you think of me as obsolete? You do it then!" she whined.
 
