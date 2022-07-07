@@ -71,3 +71,7 @@ An image of Siona came into his memory. A verdant planet, a house overlooking a 
 "*How does it make you feel, to have produced countless sons and daughters throughout all your lives?"*
 
 Duncan lost all awareness, and deep, dreamless slumber came like a cool wave of silence over him.    
+
+>>> To [Chapter 6: Odrade's Sword](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha%3A-Chapter-VI%3A-Odrade%27s-Sword)
+
+>>> Back to [Chapter 4](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-IV:-Agenda-items)
