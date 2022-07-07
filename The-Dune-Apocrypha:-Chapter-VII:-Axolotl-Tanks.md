@@ -97,5 +97,6 @@ Much, much later, he found himself awakening from a turbulent dream. Sweaty. Whe
 
 “A collateral we require of you. As agreed before, it is all strictly business.” whispered a victorious Sheeana. She had wondered if Tleilaxu men were any different. But the sexual imprinting, the long endless exctasy, and the dependency that they created right there made this Master just a slave as any other. Minutes later, she re-appeared in front of Duncan while lost deep into Mentat concentration. "He is mine,” she savored her triumphant words. 
 
->>> Next Chapter
+>>> [Chapter VIII: Prime Extrapolation](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-VIII:-Prime-Extrapolation)
+
 >>> Back to [Chapter 6](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha%3A-Chapter-VI%3A-Odrade%27s-Sword)
