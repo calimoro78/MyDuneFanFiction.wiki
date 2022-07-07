@@ -1,4 +1,4 @@
-# Chapter IV
+# Chapter IV: Agenda items
 
 >*Beginnings are such delicate times.* 
 >--– JESSICA OF HOUSE ATREIDES
@@ -115,5 +115,6 @@ Duncan (*distraught*): "The Paul Atreides who lived through him wanted me around
 
 Teg: "And that is, of course, the Primary computation. Surely Paul loved you, as well as the Duke Leto and Jessica." *(footsteps toward the opposite door) *"And after all you were and are an incredible military mind. But now, compute the question: why did Leto keep bringing you back? *What part of the Golden Path required, may still require, a Duncan Idaho?"*
 
->>>
+>>> To [Chapter 5: A Mentat's Dream](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-V:-A-Mentat%E2%80%99s-Dream)
+
 >>> Back to [Chapter 3](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-III:-Taboo-breakers)
