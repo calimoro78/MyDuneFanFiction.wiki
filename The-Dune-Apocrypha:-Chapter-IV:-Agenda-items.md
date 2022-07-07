@@ -40,17 +40,17 @@ Teg: “Yes. We should not discuss our position, not even for the ship’s softw
 
 Duncan: "I doubt they have the time to look for us. Murbella is going to have her hands full with the Matres for a long time."
 
-Sheeana: "How can we be sure? I was their Missionaria's carefully planned prophetess, and you my *presumptive *Royal Consort."
+Sheeana: "How can we be sure? I was their Missionaria's carefully planned prophetess, and you my *presumptive* Royal Consort."
 
 Duncan *(stiffly)*: “Presumptive is the right word.”
 
-Teg: "Duncan is right about Murbella. Axolotl tanks *may *have turned us into a cheap commodity. They can recreate all of us -- if they have gathered cell samples in advance and can overcome some petty prejudices, particularly about cloning Reverend Mothers."
+Teg: "Duncan is right about Murbella. Axolotl tanks *may* have turned us into a cheap commodity. They can recreate all of us -- if they have gathered cell samples in advance and can overcome some petty prejudices, particularly about cloning Reverend Mothers."
 
 Sheeana (*gasping*): "They will not dare!"
 
 Duncan: "Your Sisterhood's sense of morality may change quite quickly…”
 
-Sheeana: “It *was *my Sisterhood…”
+Sheeana: “It *was* my Sisterhood…”
 
 Duncan: “...if survival is at stake. We should assume they have cell samples for all of us and Scytale. Ask the Odrade Memory in you."
 
@@ -60,7 +60,7 @@ Duncan: "And each Sheaana they create will be a rebel one, like you. Do you thin
 
 Sheeana: "Aah," *(another pause)* "maybe. If survival required it. The question is, whether Murbella will do it."
 
-Teg: "Third agenda item: we are a spaceship flying no flag and traveling in the void of space. We have a crew of forty-three, including a splintered cell from Secret Israel, Tleilaxu Master Scytale, and four futars. Besides *our *survival, I would like to invite you all, and I'd like to include the entire crew of this ship too, to think about what you want to do with your life in the Scattering. Under the constraint that in no way we can leave clues as to our position to either the Sisterhood or any Honored Matres group that could still exist."
+Teg: "Third agenda item: we are a spaceship flying no flag and traveling in the void of space. We have a crew of forty-three, including a splintered cell from Secret Israel, Tleilaxu Master Scytale, and four futars. Besides *our* survival, I would like to invite you all, and I'd like to include the entire crew of this ship too, to think about what you want to do with your life in the Scattering. Under the constraint that in no way we can leave clues as to our position to either the Sisterhood or any Honored Matres group that could still exist."
 
 Sheeana: “Right. And it is about time we call an all-hands meeting. I will send word. In an hour on this very deck.” 
 *(Footsteps, Sheeana walking out)*
@@ -83,7 +83,7 @@ Duncan: "There may be bigger powers at work than we know."
 
 Teg: "You are going to have to be more specific than this."
 
-Duncan *(footsteps, about to step out of the room*): "I will soon."
+Duncan *(footsteps, about to step out of the room)*: "I will soon."
 
 Teg: "And, Duncan?"
 
@@ -113,7 +113,7 @@ Teg: “Focus on this instead, will you? As a Mentat. Why did Leto II the Tyrant
 
 Duncan (*distraught*): "The Paul Atreides who lived through him wanted me around to keep him company in his lone journey across the millennia."
 
-Teg: "And that is, of course, the Primary computation. Surely Paul loved you, as well as the Duke Leto and Jessica." *(footsteps toward the opposite door) *"And after all you were and are an incredible military mind. But now, compute the question: why did Leto keep bringing you back? *What part of the Golden Path required, may still require, a Duncan Idaho?"*
+Teg: "And that is, of course, the Primary computation. Surely Paul loved you, as well as the Duke Leto and Jessica." *(footsteps toward the opposite door)* "And after all you were and are an incredible military mind. But now, compute the question: why did Leto keep bringing you back? *What part of the Golden Path required, may still require, a Duncan Idaho?"*
 
 >>> To [Chapter 5: A Mentat's Dream](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-V:-A-Mentat%E2%80%99s-Dream)
 
