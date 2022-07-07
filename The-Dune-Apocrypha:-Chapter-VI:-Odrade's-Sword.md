@@ -77,41 +77,26 @@ She approached the man and noticed he was strumming a modern baliset, black in e
 
 The man was singing. She slowed down her pace to listen:
  
-*Eventide in the grassy marsh*
+*Eventide in the grassy marsh*  
+*Moonflowers open wide,*  
+*Shadows vanish from my heart*  
+*As the bright-eyed girl smiles;*  
 
-*Moonflowers open wide,*
+*The bright-eyed girl smiled at me*  
+*Her hair as red as fire;*  
+*With Danian words, swayed my resolve*  
+*I’d do what she required;*  
 
-*Shadows vanish from my heart*
-
-*As the bright-eyed girl smiles;*
-
- 
- 
-*The bright-eyed girl smiled at me*
-
-*Her hair as red as fire;*
-
-*With Danian words, swayed my resolve*
-
-*I’d do what she required;*
-
- 
- 
-*The bright-eyed girl smiled at me*
-
-*Her mouth as sweet as pearl;*
-
-*Was it heaven’s joy, or an evil ploy*
-
-*My heart’s desire and…*
-
+*The bright-eyed girl smiled at me*  
+*Her mouth as sweet as pearl;*  
+*Was it heaven’s joy, or an evil ploy*  
+*My heart’s desire and…*  
 
 He stopped there, the last chord lingering in the hot air.
 
 “My lady, could you by chance help me complete this stanza?” 
 
 *Ha, definitely a male companion in training.* “Yes?”
-
 
 “What rhymes with pearl?” asked the man. Murbella stopped in her tracks.
 
@@ -130,17 +115,10 @@ He stopped there, the last chord lingering in the hot air.
 
 “Oh, but it’s not finished:
 
-
-
-*The bright-eyed girl, sweet was her smile,*
-
-*Her passion burned like flame;*
-
-*Her man I killed, desire-filled,*
-
-*My mind she had beguiled*.”
-
-
+*The bright-eyed girl, sweet was her smile,*  
+*Her passion burned like flame;*  
+*Her man I killed, desire-filled,*  
+*My mind she had beguiled*.”  
 
 “That last verse needs work, too,” she could not refrain from commenting.
 
