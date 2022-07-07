@@ -37,4 +37,4 @@ In a last glimpse of awareness, Oriana the Acolyte saw herself from above, parti
 >>> [Chapter 3: Taboo breakers](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-III:-Taboo-breakers) <<<
 
 
->>> [Back to Chapter 1](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-I) <<<
+>>> [Back to Chapter 1](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-I---Of-a-Reverend-Mother%E2%80%99s--Encounter-in-the-Scattering) <<<
