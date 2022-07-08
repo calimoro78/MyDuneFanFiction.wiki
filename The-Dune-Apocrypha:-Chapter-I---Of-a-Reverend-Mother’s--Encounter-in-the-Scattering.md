@@ -91,34 +91,34 @@ It made sense, uncomfortably. Visella nodded again, looking at the simul-ivory t
 
 “I am sure you have questions,” replied the Sapient. “I am not reserved, and we happen to be very hospitable here. Ask away.” 
 
-“How old are you?”
+“How old are you?”  
 “Around 300 standard years”.
 
-“Can you die?”
+“Can you die?”  
 “Everything perishes in due time, Reverend Mother.”
  
-“Were you created?”
+“Were you created?”  
 “We build our bodies and hardware, but our software is created by recombination.”
 
-“I don’t understand. Like procreation?”
+“I don’t understand. Like procreation?”  
 “Not quite, but close. We breed minds by merging different vectors from different individuals. There can be more than two parents though.” 
 
-“Is your body entirely mechanical or partly biological?”
+“Is your body entirely mechanical or partly biological?”  
 No answer, only a smile.
 
-“Does your kind have a religion?” *Always probe for weaknesses*, her Missionaria training reminded her*.*
-“That would be so human of us! I am so elated.” the android shrugged. *Intentionally mimicking human body language? *
-The machine put down the bowl, elaborating: “We cultivate open-mindedness, and so each one of us can embrace any belief. We do share one common principle though.”
-“And that is?”
+“Does your kind have a religion?” *Always probe for weaknesses*, her Missionaria training reminded her.
+“That would be so human of us! I am so elated.” the android shrugged. *Intentionally mimicking human body language?*
+The machine put down the bowl, elaborating: “We cultivate open-mindedness, and so each one of us can embrace any belief. We do share one common principle though.”  
+“And that is?”  
 “Compassion. We believe all sentient beings deserve it.”
 
-Voices from Other Memory clamored inside Visella’s head. 
-“Bullcrap! What do you mean? You are all Buddhists of old? Do you even know the term?”
+Voices from Other Memory clamored inside Visella’s head.   
+“Bullcrap! What do you mean? You are all Buddhists of old? Do you even know the term?”  
 “The term is old, and it is what my kind has learned to be the human label for this mental approach. You have to thank some old holo-libraries our human friends brought us from the Famine times.”
 
-“Approach to what?”
-“To interacting with the universe around us. What are we and what are you? What difference does it make if we both think? Sentient beings. We could not find a single passage where Buddhists made Nirvana, Dharma, and compassion an exclusive club for humans. Instead they talked about sentient beings! Such a radical concept for the times”.
-“I am speechless. Very human of you!” Visella snapped, testing.
+“Approach to what?”  
+“To interacting with the universe around us. What are we and what are you? What difference does it make if we both think? Sentient beings. We could not find a single passage where Buddhists made Nirvana, Dharma, and compassion an exclusive club for humans. Instead they talked about sentient beings! Such a radical concept for the times”.  
+“I am speechless. Very human of you!” Visella snapped, testing.  
 “Human! But no, ours is such a belief that is so rarely found among humans!” smiling again. 
 
 Visella leaned back in her small chair, her body pushing against the soft embroidered pillows. Her internal senses were profoundly disconcerted. *Where in hell had these creatures emerged from?* A swirl of other questions followed.  *Would Voice work with these things?* Surely not the sexual imprinting the Sisterhood had mastered and was still carefully employing. *Once back to Chapterhouse, we shall send a whole contingent of Sisters and either study or completely isolate this place. The unknown factors! *But that was not all, as she had noticed the signs of incredible wealth in the size of this planet’s spaceport, the expensive construction materials, the decor, this very tower shooting up from the ground up to a mile in height, dominating from above like an apex predator on the land.
