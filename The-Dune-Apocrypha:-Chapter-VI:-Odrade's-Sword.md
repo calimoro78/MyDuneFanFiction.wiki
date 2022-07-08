@@ -108,7 +108,7 @@ He stopped there, the last chord lingering in the hot air.
 
 “My heart warms in the air? No, this is it: *Was it heaven’s joy or an evil ploy / Fulfilled my heart’s desire.*” he finished, caressing the instrument. She could not but notice his physical prowess, delicate features in a muscular body. Somehow he reminded her of a jaguar. 
 
- Murbella commented: “Beautiful voice.”
+ Murbella commented: “Beautiful voice.”  
 “Thank you, fair lady.”  
 
 “Not so much the words”.
