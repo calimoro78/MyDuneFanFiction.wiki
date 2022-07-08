@@ -50,7 +50,7 @@ What now?
 
 His plan had been to free himself from the grasp of the Sisterhood.
 
-*I have never sworn an oath to the Bene Gesserit.* 
+*I never swore an oath to the Bene Gesserit.* 
 
 Thoughts of Jessica came back to him .A long, long time ago, he was in love with her, as was every lieutenant in the House. In his time under Leto II he had married more than one woman who looked like Jessica reborn, picked among the Emperor's  Fish Speakers. Just like Miles Teg was a carbon copy of the original Duke Leto I of Caladan.
 
