@@ -121,7 +121,7 @@ Voices from Other Memory clamored inside Visella’s head.
 “I am speechless. Very human of you!” Visella snapped, testing.  
 “Human! But no, ours is such a belief that is so rarely found among humans!” smiling again. 
 
-Visella leaned back in her small chair, her body pushing against the soft embroidered pillows. Her internal senses were profoundly disconcerted. *Where in hell had these creatures emerged from?* A swirl of other questions followed.  *Would Voice work with these things?* Surely not the sexual imprinting the Sisterhood had mastered and was still carefully employing. *Once back to Chapterhouse, we shall send a whole contingent of Sisters and either study or completely isolate this place. The unknown factors! *But that was not all, as she had noticed the signs of incredible wealth in the size of this planet’s spaceport, the expensive construction materials, the decor, this very tower shooting up from the ground up to a mile in height, dominating from above like an apex predator on the land.
+Visella leaned back in her small chair, her body pushing against the soft embroidered pillows. Her internal senses were profoundly disconcerted. *Where in hell had these creatures emerged from?* A swirl of other questions followed.  *Would Voice work with these things?* Surely not the sexual imprinting the Sisterhood had mastered and was still carefully employing. *Once back to Chapterhouse, we shall send a whole contingent of Sisters and either study or completely isolate this place. The unknown factors!* But that was not all, as she had noticed the signs of incredible wealth in the size of this planet’s spaceport, the expensive construction materials, the decor, this very tower shooting up from the ground up to a mile in height, dominating from above like an apex predator on the land.
 
 “*How many?”*
 “We are a small group by choice.”
@@ -144,7 +144,7 @@ She had to reconsider her predicament. *As the Mentat had said: “Nothing is ou
 
 “I have noticed your spaceport” continued Visella. An oblique look. “Smugglers?”
 
-“Only proper business. Tropical hardwoods, our signature rose water. Fine tea. Advanced electronics. No weaponry, though,” A pause. “Don’t you see how fantastic this is, Reverend Mother? I think you are starting to think of me as a *person”. *That lingered in the air. 
+“Only proper business. Tropical hardwoods, our signature rose water. Fine tea. Advanced electronics. No weaponry, though,” A pause. “Don’t you see how fantastic this is, Reverend Mother? I think you are starting to think of me as a *person*”. That lingered in the air. 
 
 “Benefit of the doubt, *sentient being,*” snapped Visella.  A suspicion. “Why Arbatar, is this just a ruse? Is this a simulated performance? A Turing test? You are declared conscious if you give me the impression of being so? Who is the puppeteer holding your strings?”
 
@@ -156,7 +156,7 @@ Revelation struck.
 “Please, you are safe here. No harm will come to you, Reverend Mother.” Arbatar was standing up slowly with open hands. 
 “So long as I do not try to leave!”  
 “Yes. We do not wish our presence to be noticed.”
-“By whom? The CHOAM? By the *sentient beings *of my Order? Well I see now the extent of your *compassion!*”
+“By whom? The CHOAM? By the *sentient beings* of my Order? Well I see now the extent of your *compassion!*”
 “Not quite there Reverend Mother, but close. My compassion for you is balanced by the compassion and desire for safety for countless more sentient beings on this planet. And no, we prefer your kind not to know about us, either”. Arbatar relaxed once again, sat back down on her knees and grabbed the bowl. 
 
 “And what would happen if I fled, Arbatar?” said Visella dropping back onto the chair.
