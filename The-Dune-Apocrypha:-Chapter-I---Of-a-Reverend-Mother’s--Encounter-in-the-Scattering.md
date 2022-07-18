@@ -23,22 +23,22 @@ Her host finally broke the silence with a melodious voice: “Good morning, Reve
 
 Visella kept quiet, watching the ritual that was performed in front of her. Arbatar kneeled on the tatami and proceeded to clean with a white rectangular hemp cloth several utensils, including a whisk and a bowl in white mottled with azure clouds. Visella noticed how the straight, squared edges of the gray kettle contrasted elegantly with the curves and the hazy hues of the bowl. Water was poured from a black rectangular flagon into a gray kettle, which immediately glowed a faint orange when placed on a stone-like circle. Bubbles came up on the surface of the water. *Must be raging hot!* thought the Reverend Mother from her small chair. 
 
-Still waiting, she focused on the beautiful sunny morning and the rainforest landscape that was stretching just beyond the parapet. The moist air, the dawn light invited joy and calm, but it had the opposite effect on the Reverend Mother. *A beautiful sunrise on a beautiful land… why am I nervous? Because I need out! This is too tall a building for the mind to be entertained by the sweetness of nature! There should be howling winds here, not a gentle breeze. *
+Still waiting, she focused on the beautiful sunny morning and the rainforest landscape that was stretching just beyond the parapet. The moist air, the dawn light invited joy and calm, but it had the opposite effect on the Reverend Mother. *A beautiful sunrise on a beautiful land… why am I nervous? Because I need out! This is too tall a building for the mind to be entertained by the sweetness of nature! There should be howling winds here, not a gentle breeze.*
 
 Holding the scaling kettle in her hands, the Sapient Arbatar poured water into the bowl with a sweeping move.
 
-*Something is wrong. *Realization struck her as she swept her gaze across her host’s figure, the angle of the elbow, the perfect hairdo, the curiously long middle finger on her left hand. *She is not human. Face Dancer? No. How hot is that kettle she is grasping with her bare hands? By all Gods below! Her skin is not burning. She is a machine!*
+*Something is wrong.* Realization struck her as she swept her gaze across her host’s figure, the angle of the elbow, the perfect hairdo, the curiously long middle finger on her left hand. *She is not human. Face Dancer? No. How hot is that kettle she is grasping with her bare hands? By all Gods below! Her skin is not burning. She is a machine!*
 
-“Tea?” the android in front of her asked colloquially, placid eyes staring at some point over the hood of the Reverend Mother’s *aba* vest, amusement showing all over. She scooped a green powder from a red ball-shaped container mottled in white, poured it into the bowl and dissolving it in the water with a whisk. Matcha powder*.*
+“Tea?” the android in front of her asked colloquially, placid eyes staring at some point over the hood of the Reverend Mother’s *aba* vest, amusement showing all over. She scooped a green powder from a red ball-shaped container mottled in white, poured it into the bowl and dissolving it in the water with a whisk. Matcha powder.
 
 Overcoming her rigid Bene Gesserit self-control, Reverend Mother found herself gaping at this uncanny *thing*, then recomposed herself; but not before she had let escape a repelled look. 
 *Thou shalt not make a machine in the likeness of a human mind!*
 
-*Gods below! What blasphemy has humanity created here? *She was thinking*. And she is the gatekeeper to my safe passage out of here. *The Bene Gesserit calm took over once again. *My Mission has ended and this is but a stop on the way home. *She continued to remain in awkward silence. *But this could turn out to be a big annoyance. It will be wise to investigate first. Is this Arbatar a thinking machine, or just an automata somebody else is maneuvering? *
+*Gods below! What blasphemy has humanity created here?* She was thinking. *And she is the gatekeeper to my safe passage out of here.* The Bene Gesserit calm took over once again. *My Mission has ended and this is but a stop on the way home.* She continued to remain in awkward silence. *But this could turn out to be a big annoyance. It will be wise to investigate first. Is this Arbatar a thinking machine, or just an automata somebody else is maneuvering?*
 
 The android Arbatar looked at the bowl, the tea powder completely dissolved in the hot water; put down the kettle and brought the bowl with two hands to her perfectly contoured red lips, taking a ceremonial sip. Then offered it to the Reverend Mother.
 
-Visella was still young for Bene Gesserit standards, but ten years in the Scattering had left a mark, a wrinkle under her eyes, her natural beauty had become fiercer, her muscles more sinewy. But somehow she felt aging another decade with that exchange of glances. Her hands accepted the bowl. *I am so worn out by my Mission. *She opened her lips, but not to sip. “Is that Gamont’s matcha? The leaves’ fragrance is so unique.” She hesitated.
+Visella was still young for Bene Gesserit standards, but ten years in the Scattering had left a mark, a wrinkle under her eyes, her natural beauty had become fiercer, her muscles more sinewy. But somehow she felt aging another decade with that exchange of glances. Her hands accepted the bowl. *I am so worn out by my Mission.* She opened her lips, but not to sip. “Is that Gamont’s matcha? The leaves’ fragrance is so unique.” She hesitated.
 
 “Not quite, but close,” spoke her host. “It is our best local variety. Harvested in the hills of our southern continent twice a year. But I hear nothing can match the Old Empire’s leaves. CHOAM ships bring Gamont’s matcha tea here sometimes,” continued the Sapient, still smiling. 
 
@@ -50,7 +50,7 @@ Visella sipped in silence. Contrary to what her Memories were telling her to be 
 
 “What are you thinking now?” the android continued, the direct question going deep into the Reverend Mother’s mind. Water poured out of the kettle into the second bowl, hot steam clouds evaporating in the brisk morning air. There they stood on a terrace hundreds of feet above the canopy of a lush tropical forest, colorful birds below them swerving in the light breeze and singing their morning songs. Humidity in the air. It was going to be an oppressively hot morning.
 
-“Does it matter? What are *you* *thinking*?” Visella rebuked.
+“Does it matter? What are *you thinking*?” Visella rebuked.
 “Thank you for being open to me having a thinking process, Reverend Mother. I am aware of the deep beliefs coming from the ancient Butlerian Jihad. I have come to trust my mental process to come close to yours”. She paused while sipping tea. “Beginnings like these are interesting. Some risk taking is required. I would ask you to indulge me in a little game. Take this piece of parchment and the pen. We will both write down what is going through our minds right now and then exchange papers.”
 
 “Why?” replied a puzzled Visella. Just a smile in return. Visella took the pen and scribbled quickly: “How do I really know you are a person, and that I should treat you as one?” They exchanged sheets. Arbatar's paper read: “We don’t know if we think alike, but what harm is there in presuming we do?” A smile came to her lips, and she let it be. After all, a smile can mean anything. 
