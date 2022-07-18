@@ -61,12 +61,12 @@ Visella sipped in silence. Contrary to what her Memories were telling her to be 
 
 “I have never met an *original* Reverend Mother from the Million Worlds. Others who were similar. Not quite, but close. From my vantage point, I ask myself the same question: how do I know your mental process is free of conditionings? Do you have no masters?”
 
-*Lectured by a machine! “*You were programmed, I was not.”
+*Lectured by a machine!* “You were programmed, I was not.”
 
 “Were you not? What are those precious genes, the Siona markers, that you carry? And the rigorous training? So they are not directing your actions?”
 
 “Spare me your rhetoric! We are here to talk about my safe passage. Why am I here at this luxury Customs department?” 
-*She did not feel danger, but were her instincts reliable in the presence of androids? No Bene Gesserit training had ever considered this! *She closed her eyes pretending to savor the matcha (her senses told her it was the real thing, no poison nor narcotics), and sank into Other Memory accessing the countless Reverend Mothers and progenitors she held there, looking for insight. *Malkesha Tal, you lived during the Butlerian Jihad times! Give me your wisdom! *A soft, thin face of the pre-Imperium times came into her field of vision. Malkesha had been a senior Ix programmer at times where Ix built thinking machines. *Let your memories inform my sensibility here.*
+She did not feel danger, but were her instincts reliable in the presence of androids? No Bene Gesserit training had ever considered this! She closed her eyes pretending to savor the matcha (her senses told her it was the real thing, no poison nor narcotics), and sank into Other Memory accessing the countless Reverend Mothers and progenitors she held there, looking for insight. *Malkesha Tal, you lived during the Butlerian Jihad times! Give me your wisdom!* A soft, thin face of the pre-Imperium times came into her field of vision. Malkesha had been a senior Ix programmer at times where Ix built thinking machines. *Let your memories inform my sensibility here.*
 
 “Indeed," spoke Sapient Arbatar, unaware of Visella's inner dialogue. "Your safe passage. But where are my manners! You must forgive my thought-provoking experiment. I do dabble in the field of philosophy in my free time.”
 “You do! Very fitting for a machine!”
@@ -75,17 +75,17 @@ The last word hung in the air like a bringer of bad news. “If it can be hard a
 
 “You are fully organic,” continued the Sapient, “and I am not. My appearance is not that different from yours, and in fact you can say my external surface is a camouflage, the imitation of a human skin, plus the clothing I wear. I drink liquids, like this exquisite tea. When I speak to my kind, I know we can communicate fully. How do I know it is the same with you?”
 
-“Sophisms!” Visella rebuked her. *Get to the point! I need safe passage and permission to leave this planet if I am to report back to the Missionaria Protectiva. *She had ventured to a half dozen planets, disappeared for a decade-long mission, and vital recon information had to be brought back to the Sisterhood for the natural next step. *Those planets are ready for Sheeana! Bring the prophetess and spread the rites!*
+“Sophisms!” Visella rebuked her. *Get to the point! I need safe passage and permission to leave this planet if I am to report back to the Missionaria Protectiva.* She had ventured to a half dozen planets, disappeared for a decade-long mission, and vital recon information had to be brought back to the Sisterhood for the natural next step. *Those planets are ready for Sheeana! Bring the prophetess and spread the rites!*
  
 “That’s what I have come to conclude too. After all, I don’t need to be similar to *you*. I certainly do not need, nor aspire to be *human*.” This word also hung in the air, like she had said *I do not aspire to be a cooking stove.* “By the way, the rice crackers are quite nice,” the android continued nodding toward the little tray next to them.
 
-“So?” *The android did love to talk*. *Patience Sister! It is the first time in our history we have made contact with this! But right now it is only means to an end, my safe passage! There could be some useful background to bring to my Sisterhood.*
+“So?” The android did love to talk. *Patience Sister! It is the first time in our history we have made contact with this! But right now it is only means to an end, my safe passage! There could be some useful background to bring to my Sisterhood.*
 
 “Then I realized that there is a solution: environmental pressures. And natural selection.” she continued. The Reverend Mother nodded: “We are both shaped by our environment.”
 
 Another android smile: “As long as the environment shaped us the same way, as long as we have been under the same pressure to survive and perpetuate our kind, then I believe both our people have adapted to think alike.. So I am optimistic we can truly understand. Different origin, but similar necessities. More tea?”
 
-It made sense, uncomfortably. Visella nodded again, looking at the simul-ivory timepiece on her wrist. Her internal time-sense had not adjusted yet to the local circadian rhythms. *This meeting is not entirely a waste of time, but I need to go home.* Obviously she could not read an android the way you could read a human. Could she learn another way? She looked into Malkehsal’s memory again. *Would Truthsay work on this thing, if I were a Truthsayer? *
+It made sense, uncomfortably. Visella nodded again, looking at the simul-ivory timepiece on her wrist. Her internal time-sense had not adjusted yet to the local circadian rhythms. *This meeting is not entirely a waste of time, but I need to go home.* Obviously she could not read an android the way you could read a human. Could she learn another way? She looked into Malkehsal’s memory again. *Would Truthsay work on this thing, if I were a Truthsayer?*
 
 “So be it,” Visella permitted, relaxing on her chair. It was a glorious, tropical day. The haze had all evaporated, revealing a panorama that, at their height above the canopy, spanned several hundred miles from their position to the horizon. Looking outside she felt like a tiny dot at the center of a circle that *was* the endless curved horizon around her. ”I am embracing that we can express ourselves and be understood fully.” she noted impatiently. Large birds of prey roamed the skies, certainly a local breed of giant eagle dating back from the days when the planet was terraformed with imported Terran fauna; fifteen-feet wingspan, shrieks that pierced the wind. “But I am so curious. May I ask about your kind, or would that be against etiquette?”
 
