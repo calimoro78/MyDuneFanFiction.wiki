@@ -1,4 +1,4 @@
-#  Chapter VIII: Prime Extrapolation
+#  Chapter VIII: Prime Computation
 
 >We of the Bene Tleilax have developed over thousands of years an intimate vocabulary. We do not expect to understand or verbalize the Language of God. But the daily toil, the feverish work in the axolotl tanks forced us to develop new words to describe our craft. These words we forged in the sacred Islamiyat so that only Masters would remember, and transmit. But do not be fooled! Words are not wisdom. Yet, every word has meaning. They are words of power. Pronounce them at your own peril. We have a specific word for the state where a ghola is awakened while its source is still alive. That is *airbabialmin.* Moreover, we call *ghamar al'iirada*, or Submerging of the will, the fleeting time where a Master is encountering its ghola-successor, and ritually giving in. Another word we have for the state where two awakened gholas are unleashed at the same time, for they can both tap into the same memory pool. It is *antihak* *lilwahda*. We mark that as a supremely dangerous circumstance, an unholy occurrence.
 
