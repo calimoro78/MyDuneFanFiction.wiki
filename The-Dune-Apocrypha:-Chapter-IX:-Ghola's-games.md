@@ -63,7 +63,7 @@ There was no room for a third chair, so the two Mentats stood up to welcome him.
 *The next gift of the spice*, thought Teg gloomily, *is going to be a woman in an irreversible vegetative state. Our axolotl tank needs a volunteer*.
 
   
->>> [Chapter 10: The Tree of Life](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-III:-Taboo-breakers) <<<
+>>> [Chapter 10: The Tree of Life](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-X:-The-Tree-of-Life) <<<
 
 
 >>> [Back to Chapter 8](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-VIII:-Prime-Extrapolation) <<<
