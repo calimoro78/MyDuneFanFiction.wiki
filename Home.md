@@ -16,7 +16,7 @@ Welcome to the MyDuneFanFiction wiki!
 
 [Chapter VIII](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-VIII:-Prime-Extrapolation): Prime Computation
 
-[Chapter XI](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-IX:-Ghola's-games): Ghola's Games
+[Chapter XI](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-IX:-Ghola's-games): Gholas' Games
 
 [Chapter X](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-X:-The-Tree-of-Life): The Tree of Life
 
