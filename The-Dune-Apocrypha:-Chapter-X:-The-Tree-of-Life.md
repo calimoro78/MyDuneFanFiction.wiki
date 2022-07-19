@@ -22,7 +22,7 @@ Ten days later, the little pig's stomach had grown tenfold. His fat body made hi
 Unless a faster way out presented itself. *I remain enslaved to Sheeana and her Sisters. But they don’t have my soul. I remain Your humble servant*.
   
      
->>> [Chapter 11: Contingency Plans](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-III:-Taboo-breakers) <<<
+>>> [Chapter 11: Contingency Plans](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-XI:-Contingency-Plans) <<<
 
 
 >>> [Back to Chapter 9](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-IX:-Ghola's-games) <<<
