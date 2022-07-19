@@ -2,7 +2,7 @@
 
 >*Mentat state can be observed as a state of flow. Only a naive mind can derive the most accurate inferences. Your mind is the lenses with which the data is absorbed, classified and used as the test of the pattern. It is of primary importance to recognize that us Mentats can never be truly objective. That is an end-state that will take your entire lifetime, an asymptote you should always strive for. You have already learned how to assess that and remove the gross sources of bias in order to reach a tabula rasa state, an empty container where inferences can be created anew. Yet the peril of a subjective seed into the computation is always there. The solution to that is three-fold: seek contrast in your data sources, seek diverging assumptions, and identify radical vantage points.* 
 >  
->- THE NEW MENTAT HANDBOOK, CVII EDITION
+>-- THE NEW MENTAT HANDBOOK, CVII EDITION
 
 “I have come to terms with it. It is best for me to be here in the no-ship than on Chapterhouse right now,” murmured Miles Teg.
 
