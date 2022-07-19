@@ -14,4 +14,13 @@ Welcome to the MyDuneFanFiction wiki!
 
 [Chapter VII](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-VII:-Axolotl-Tanks): Axolotl Tanks 
 
-[Chapter VIII](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-VIII:-Prime-Extrapolation): Prime Extrapolation 
+[Chapter VIII](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-VIII:-Prime-Extrapolation): Prime Computation
+
+[Chapter XI](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-IX:-Ghola's-games): Ghola's Games
+
+[Chapter X](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-X:-The-Tree-of-Life): The Tree of Life
+
+[Chapter XI](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-XI:-Contingency-Plans): Contingency Plans
+
+[Chapter XII](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-XII:-Cognitive-Gaps): Cognitive Gaps
+ 
