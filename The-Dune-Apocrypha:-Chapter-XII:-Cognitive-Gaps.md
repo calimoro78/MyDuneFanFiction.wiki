@@ -4,7 +4,7 @@
 >
 > -— THE IXIAN RENAISSANCE    
 
-Four cards were laid on a white table in front of Reverend Mother Visella, who was captive on the unmapped planet of Agarath. She had been at this for the whole morning, comfortably sitting in her newly assigned apartments in one of the vertiginously high towers in the jungle. A robo-server pointed at the cards with a robotic arm and asked in a mechanical voice: “Each card has numbers or letters printed on each side.”
+Four cards were laid on a white table in front of the Reverend Mother Visella, who was captive on the unmapped planet of Agarath. She had been at this for the whole morning, comfortably sitting in her newly assigned apartments in one of the vertiginously high towers in the jungle. A robo-server pointed at the cards with a robotic arm and asked in a mechanical voice: “Each card has numbers or letters printed on each side.”
 “I’d rather be done with this,” she commented, unsure whether the robo-server listened. Giant eagles were circling around the building, using a thermal column to lift. They were spectacular to watch. With a sigh, she focused her gaze on the four cards, which read: 1, K, A, 4. *Feeling under the lenses like an Acolyte's examination*.   
 “Allow me to focus you on the task at hand, Reverend Mother. Which cards would you turn to prove this rule: behind every vowel there is always an even number?”  
 She paused. “A and 1.”  
