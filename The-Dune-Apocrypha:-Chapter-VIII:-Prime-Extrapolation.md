@@ -57,7 +57,7 @@ Teg stood up and motioned toward the door. “You need expert help. Prime Extrap
 
 Bellonda looked at the table. Very carefully, she breathed in, focusing. Then, very suddenly but very calmly, her eyes lit up. And she *gasped.* *Allies!* 
   
->>> To [Chapter 8: Ghola's Games](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-IX:-Ghola's-games)   
+>>> To [Chapter 9: Ghola's Games](https://github.com/calimoro78/MyDuneFanFiction/wiki/The-Dune-Apocrypha:-Chapter-IX:-Ghola's-games)   
    
   
   
