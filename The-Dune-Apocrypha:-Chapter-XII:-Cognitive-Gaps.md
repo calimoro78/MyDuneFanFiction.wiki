@@ -128,8 +128,8 @@ She sighed. “And so I am once again your captive, I just won’t die too soon.
 “As it befits a Reverend Mother”.    
 “As it befits a moral being. A species that is hard to find.”  
 “You are sifting people!” she sneered.  
-“And machines alike,” the Sapient smiled complicitly. “Why, we learn from the best!”  
-“Then I will teach you a lesson you will never forget!”  
+“And machines alike,” the Sapient smiled complicitly, “Why, we learn from the best!”  
+“Then I will teach you a lesson you will never forget!” she replied.  
 “And thus teaching to one another, our two kinds will endure.”  
 Arbatar's face betrayed only elation, with a degree of amusement. The android stood with her hands joined as other people -- *new captors?* -- helped Visella to the nearest vehicle, where she collapsed thankful on the seat, exhausted and enraged.  
 A gust of air blew dust all around them as the vehicle sped through the tarmac, and the wind blew in whirlwinds on the hot surface of the spaceport’s field. A giant eagle from above shrieked and its sound was heard to the very top of the mile-high buildings that towered around them.   
