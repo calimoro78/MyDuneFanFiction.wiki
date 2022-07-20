@@ -76,8 +76,8 @@ She saw the fork in the road.
 Leerna, her captor, laid on the floor, blood rapidly flowing onto the floor from the gash Visella had opened with her bare fingers. The poor thing was gasping for air.   
 Freedom, just a few feet away.  
 Visella jumped through the open door of the ship's airlock and into the cockpit no more than ten paces away, used her thumb on the scanner which instantly activated the ship's systems, started the engines and initiated the take off procedure, sealing both airlock doors. Within five seconds, all systems were nominal. Outside of the window she could see no reaction -- the robo-servers standing idle next to the gurney outside, the airlock out of sight. The internal camera showed red on the metal floor.  
-The Sisterhood needs to know!  
-*Freedom was near...*  
+*The Sisterhood needs to know!*  
+Freedom was near...  
 ... so near...  
 ... and yet...  
 ... and then just yet...  
@@ -108,8 +108,8 @@ The engines had shuttered -- if they had installed remote controls, at this poin
 "How could you be here in such a short time? Was all this planned?"  
 "Was it?"  
 Rage filled her once again.  
-“So that was a fabrication? How did you guess my intentions?”  
-“No fabrication, Reverend Mother. The opportunity for a natural experiment presented itself,” Sapient Arbatar's smile was not a mocking one, “one you brilliantly passed!”  
+“So that was staged? How did you guess my intentions?”  
+“No tricks, Reverend Mother. The opportunity for a natural experiment presented itself,” Sapient Arbatar's smile was not a mocking one, “one you brilliantly passed!”  
 “You infamous piece of circuitry! You did keep me away from the ship until you were sure I was going to go into withdrawal…”  
 “Crisis and survival.”  
 “You wanted to see how far I would go? Discover my hidden spice reserve? Pocket the money?”  
