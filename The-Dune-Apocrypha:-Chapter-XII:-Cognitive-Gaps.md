@@ -48,7 +48,7 @@ Leerna remained silent.
 “But there is no spice in the Scattering, Reverend Mother. How did you?”  
 Visions started interfering with her eyesight.   
 “My ship…” she continued, gasping for air. “My stash...” then started to shake uncontrollably.   
-A robo-server swung the door open coming in. Visella was gently laid on a gurney by two robo-servers, with Leerna at her side. Other Memory invaded her erratric thought process, an endless procession of Reverend Mothers too scared to be kept in check. The face of her own biological mother took over her inner eye. *Now the seizure starts. Focus on your mind while letting go of your body*. A pain greater than the Agony started enveloping her into a nighmarish darkness.  
+A robo-server swung the door open coming in. Visella was gently laid on a gurney by two robo-servers, with Leerna at her side. Other Memory invaded her erratic thought process, an endless procession of Reverend Mothers too scared to be kept in check. The face of her own biological mother took over her inner eye. *Now the seizure starts. Focus on your mind while letting go of your body*. A pain greater than the Agony started enveloping her into a nightmarish darkness.  
 
 In between the spasms she detected the injection of a sedative, which did little to slow down the seizure. “To my ship!” she continued to implore.   
 Finally a reluctant Leerna ordered the robots to a transport. “To the ship! I will get clearance to open it!” she shouted in a microphone attached to her suit.  
@@ -64,14 +64,14 @@ Saffron and indigo lights sparkled in the twilight, carrying distorted memories 
 The aching was so insufferable it was speaking to her.  
 Filaments of firefly-like light glowed from hundreds of people locking arms together.   
 Rushed footsteps coming back and hands gently raising her chest.   
-A drop of a liquid touched her toungue, felt blue in her mouth in a synestetic sensation as she swirled it, tasted it, welcomed it. From out in the nowhere her mind came back, like an echo bouncing back across millions of worlds. A fraction of a second had elapsed, but in her subjective time it seemed several minutes.   
+A drop of a liquid touched her tongue, felt blue in her mouth in a synesthetic sensation as she swirled it, tasted it, welcomed it. From out in the nowhere her mind came back, like an echo bouncing back across millions of worlds. A fraction of a second had elapsed, but in her subjective time it seemed several minutes.   
 "Reverend Mother, open your eyes!" implored Leerna.  
 Visella opened her eyes...  
 ... a flicker of awareness ...   
 ... nerves once again tense like at the peak of her training...  
 ... the sudden twisting of the body with her fingers rigid like a blade...     
 "Revere.. Oh!" a gush of blood erupted from the jugular which had been cut just below Leerna's chin.  
-Visella was up and even before she could ask herself if she could stand. The drop of spice had been way more than her daily dose but still short of what her body needed. *Like a drunk body being uncerimoniously awakened by a drop of wine after a night's drinking*, she could not help herself from thinking as the similitude appeared unbidden in her mind from the depth of Other Memory. Time felt suspended.  
+Visella was up and even before she could ask herself if she could stand. The drop of spice had been way more than her daily dose but still short of what her body needed. *Like a drunk body being unceremoniously awakened by a drop of wine after a night's drinking*, she could not help herself from thinking as the similitude appeared unbidden in her mind from the depth of Other Memory. Time felt suspended.  
 She saw the fork in the road.  
 Leerna, her captor, laid on the floor, blood rapidly flowing onto the floor from the gash Visella had opened with her bare fingers. The poor thing was gasping for air.   
 Freedom, just a few feet away.  
@@ -82,7 +82,7 @@ Freedom was near...
 ... and yet...  
 ... and then just yet...  
 Visella catapulted herself out of the cockpit, crashed open a nearby container and in a moment was back opening the airlock door. Self-shaping bandages and a blood-stiller syringe emerged from the container and were in her hands before she could think.  
-A few moments later, a stabilized Leerna was breathing through a tube pierced in her throat while the blood has stopped hemoragging, the vein held firm in place with the improvised medical equipment.   
+A few moments later, a stabilized Leerna was breathing through a tube pierced in her throat while the blood has stopped hemorrhaging, the vein held firm in place with the improvised medical equipment.   
 *Now bring her in and take off!*  
 And right then, the engines shuttered. The robo-servers opened the outside door, entering with the gurney and Sapient Arbatar following suit.  
 "Help me! She is stable now but needs a transfusion! She is unconscious, her pulse is stable."  
@@ -115,13 +115,13 @@ Rage filled her once again.
 “You wanted to see how far I would go? Discover my hidden spice reserve? Pocket the money?”  
 “The spice? *Pah*!” Arbatar waived a hand as to say *like sand in the wind*!  
 Visella was shocked. “That thimble of spice that is my sustenance could buy you a planet here in the Scattering!”  
-Arbatar offered her arm to steady the Reverend Mother's pace as they stepped out in the open. A dozen so people stood outside in what looked like military gear.   
+Arbatar offered her arm to steady the Reverend Mother's pace as they stepped out in the open. A dozen people stood outside in what looked like military gear.   
 “But courage and wisdom weighs less and is worth more, Reverend Mother. What is the weight of a soul?”  
 She sighed. “And so I am once again your captive, I just won’t die too soon.”   
 “Aaah, but we would like you to rule instead, Visella” said the android, using her name for the first time.  
 “What?”  
-“Moral obligations and natural pressures. We just witnessed an outstanding performance. Will you accept to become one of our Six Judges?  
-“Your Judges? But there are only Five, all machines like you…”  
+“Moral obligations and natural pressures. We just witnessed an outstanding performance. Will you accept to become one of our Six Sages?  
+“Your executive council? But there are only Five, all machines like you…”  
 “It is time to introduce new sensibilities.”  
 “You still won’t let me leave!”  
 “No, but you will be in a position of power and respect.”  
