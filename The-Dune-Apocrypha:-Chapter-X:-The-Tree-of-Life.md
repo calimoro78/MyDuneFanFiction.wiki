@@ -18,7 +18,7 @@ If only he had some company. He thought of Waff, even of Bijaz. *Bijaz, Malik-br
 
 Ten days later, the little pig's stomach had grown tenfold. His fat body made his movements slow in its pen. The zipper on its stomach allowed for easy access when the enzymes needed to be extracted. Fluids from the lizard being refined and elaborated via the mammal's digestion. The eleventh day, the lizard was transplanted into the stomach cavity. *The primordial stew*.   
 
-*Every great work has its unnamed victims*. He kept the lizard-tree alive with the aid of fluid mixtures he kept preparing with the plant and his body fluids, collecting the new colloids from the aching pig. *In creating something, get closer to God*. His mind felt pure now, his senses balanced. *I regret the pain I caused these animals. I shall regret more the pain I will cause to the women in the tanks. Let their breasts spring spice in fountains of orange fluids, and then I will have the token to bargain for my Face Dancers*.
+*Every great work has its unnamed victims*. He kept the lizard-tree alive with the aid of fluid mixtures he kept preparing with the plant and his body fluids, collecting the new colloids from the aching pig. *In creating something, get closer to God*. His mind felt pure now, his senses balanced. *I regret the pain I caused these animals. I shall regret more the pain I will cause to the women in the tanks. Let their breasts spring spice in fountains of orange and brown fluids, and then I will have the token to bargain for my Face Dancers*.
 Unless a faster way out presented itself. *I remain enslaved to Sheeana and her Sisters. But they don’t have my soul. I remain Your humble servant*.
   
      
